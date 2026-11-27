@@ -11,9 +11,9 @@ jobs:
           python-version: '3.11'
       - name: Install dependencies
         run: |
-          pip install pyinstaller
+          pip install pyinstaller pygame
       - name: Build EXE
-        run: pyinstaller --onefile "i love you.py"
+        run: pyinstaller --onefile --noconsole "i love you.py"
       - uses: actions/upload-artifact@v4
         with:
           name: Windows-EXE
